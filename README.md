@@ -47,82 +47,6 @@ I enjoy solving complex engineering challenges, designing scalable architectures
 
 ---
 
-# 💼 Professional Experience
-
-## 🚀 Engineering Manager – Core Applications
-### Al Nafi | Aug 2022 – Present
-
-Leading engineering teams to build scalable enterprise applications, cloud infrastructure, AI-powered products, and DevOps automation.
-
-**Key Contributions**
-
-- Leading Backend, DevOps & Platform Engineering teams
-- Designing scalable software architecture
-- AWS infrastructure management
-- CI/CD automation
-- Docker & Kubernetes deployments
-- Payment gateway integrations
-- AI-powered products & automation
-- Performance optimization & production monitoring
-
----
-
-## 💻 Full Stack Developer
-### Nexia Tech | Oct 2023 – Present
-
-Building enterprise software solutions for clients.
-
-**Projects**
-
-- Custom HRM
-- Custom CRM
-- REST APIs
-- Backend Architecture
-- Database Design
-- Cloud Deployment
-
----
-
-## 💻 Full Stack Developer
-### Ranked Designs | Oct 2023 – Present
-
-Developing scalable web applications and backend services while collaborating with cross-functional teams.
-
----
-
-## 💻 Full Stack Django Developer
-### Coderz House
-
-- Backend Development
-- Django Applications
-- REST APIs
-- Database Design
-
----
-
-## 👨‍🏫 Junior Faculty
-### Aptech Pakistan
-
-Mentored students in
-
-- Python
-- Django
-- Web Development
-- Programming Fundamentals
-
----
-
-## 📊 Software Development
-### ML Sense
-
-Worked on
-
-- Data Analysis
-- Automation
-- Python
-- Reporting
-
----
 
 # 🏆 Professional Highlights
 
@@ -219,6 +143,86 @@ src="https://github-readme-stats-sigma-five.vercel.app/api?username=SameerShiekh
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=SameerShiekh77&theme=github-dark"/>
 
 </p>
+
+---
+
+
+# 💼 Professional Experience
+
+## 🚀 Engineering Manager – Core Applications
+### Al Nafi | Aug 2022 – Present
+
+Leading engineering teams to build scalable enterprise applications, cloud infrastructure, AI-powered products, and DevOps automation.
+
+**Key Contributions**
+
+- Leading Backend, DevOps & Platform Engineering teams
+- Designing scalable software architecture
+- AWS infrastructure management
+- CI/CD automation
+- Docker & Kubernetes deployments
+- Payment gateway integrations
+- AI-powered products & automation
+- Performance optimization & production monitoring
+
+---
+
+## 💻 Full Stack Developer
+### Nexia Tech | Oct 2023 – Present
+
+Building enterprise software solutions for clients.
+
+**Projects**
+
+- Custom HRM
+- Custom CRM
+- REST APIs
+- Backend Architecture
+- Database Design
+- Cloud Deployment
+
+---
+
+## 💻 Full Stack Developer
+### Ranked Designs | Oct 2023 – Present
+
+Developing scalable web applications and backend services while collaborating with cross-functional teams.
+
+---
+
+## 💻 Full Stack Django Developer
+### Coderz House
+
+- Backend Development
+- Django Applications
+- REST APIs
+- Database Design
+
+---
+
+## 👨‍🏫 Junior Faculty
+### Aptech Pakistan
+
+Mentored students in
+
+- Python
+- Django
+- Web Development
+- Programming Fundamentals
+
+---
+
+## 📊 Software Development
+### ML Sense
+
+Worked on
+
+- Data Analysis
+- Automation
+- Python
+- Reporting
+
+
 
 ---
 
