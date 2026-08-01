@@ -24,7 +24,7 @@ Building scalable cloud infrastructure, AI-powered platforms, enterprise applica
 
 ---
 
-# 👨‍💻 About Me
+# About Me
 
 I'm an **Engineering Manager** and **Senior Software Engineer** passionate about building scalable software, cloud infrastructure, and high-performance backend systems.
 
@@ -34,7 +34,7 @@ I enjoy solving complex engineering challenges, designing scalable architectures
 
 ---
 
-# 🚀 Currently Working On
+# Currently Working On
 
 - ☁ Cloud Infrastructure & DevOps
 - 🐳 Docker & Kubernetes
@@ -48,35 +48,35 @@ I enjoy solving complex engineering challenges, designing scalable architectures
 ---
 
 
-# 🏆 Professional Highlights
+# Professional Highlights
 
-✅ Engineering Manager
+- Engineering Manager
 
-✅ Senior Software Engineer
+- Senior Software Engineer
 
-✅ DevOps Engineer
+- DevOps Engineer
 
-✅ Python Backend Specialist
+- Python Backend Specialist
 
-✅ Enterprise Software Development
+- Enterprise Software Development
 
-✅ AI-powered Applications
+- AI-powered Applications
 
-✅ Cloud Infrastructure
+- Cloud Infrastructure
 
-✅ Payment Gateway Integrations
+- Payment Gateway Integrations
 
-✅ Docker & Kubernetes
+- Docker & Kubernetes
 
-✅ CI/CD Pipelines
+- CI/CD Pipelines
 
-✅ Microservices Architecture
+- Microservices Architecture
 
-✅ AWS Deployments
+- AWS Deployments
 
 ---
 
-# 🛠 Tech Stack
+# Tech Stack
 
 ## Languages
 
@@ -114,7 +114,7 @@ I enjoy solving complex engineering challenges, designing scalable architectures
 
 ---
 
-# 📈 GitHub Statistics
+# GitHub Statistics
 
 <p align="center">
 
@@ -136,7 +136,7 @@ src="https://github-readme-stats-sigma-five.vercel.app/api?username=SameerShiekh
 
 ---
 
-# 📊 Contribution Graph
+# Contribution Graph
 
 <p align="center">
 
@@ -147,9 +147,9 @@ src="https://github-readme-stats-sigma-five.vercel.app/api?username=SameerShiekh
 ---
 
 
-# 💼 Professional Experience
+# Professional Experience
 
-## 🚀 Engineering Manager – Core Applications
+## Engineering Manager – Core Applications
 ### Al Nafi | Aug 2022 – Present
 
 Leading engineering teams to build scalable enterprise applications, cloud infrastructure, AI-powered products, and DevOps automation.
@@ -167,7 +167,7 @@ Leading engineering teams to build scalable enterprise applications, cloud infra
 
 ---
 
-## 💻 Full Stack Developer
+## Full Stack Developer
 ### Nexia Tech | Oct 2023 – Present
 
 Building enterprise software solutions for clients.
@@ -183,14 +183,14 @@ Building enterprise software solutions for clients.
 
 ---
 
-## 💻 Full Stack Developer
+## Full Stack Developer
 ### Ranked Designs | Oct 2023 – Present
 
 Developing scalable web applications and backend services while collaborating with cross-functional teams.
 
 ---
 
-## 💻 Full Stack Django Developer
+## Full Stack Django Developer
 ### Coderz House
 
 - Backend Development
@@ -200,7 +200,7 @@ Developing scalable web applications and backend services while collaborating wi
 
 ---
 
-## 👨‍🏫 Junior Faculty
+## Junior Faculty
 ### Aptech Pakistan
 
 Mentored students in
@@ -212,7 +212,7 @@ Mentored students in
 
 ---
 
-## 📊 Software Development
+## Software Development
 ### ML Sense
 
 Worked on
@@ -226,9 +226,9 @@ Worked on
 
 ---
 
-# 🚀 Featured Projects
+# Featured Projects
 
-## 🎓 Al Nafi Platform
+## Al Nafi Platform
 
 Enterprise Learning Management System serving thousands of students worldwide.
 
@@ -243,7 +243,7 @@ Enterprise Learning Management System serving thousands of students worldwide.
 
 ---
 
-## ☁ Al Nafi Cloud
+## Al Nafi Cloud
 
 Cloud-based virtual lab platform enabling hands-on practical environments.
 
@@ -257,7 +257,7 @@ Cloud-based virtual lab platform enabling hands-on practical environments.
 
 ---
 
-## 💳 Payment Gateway
+## Payment Gateway
 
 Integrated multiple payment providers including:
 
@@ -270,7 +270,7 @@ Integrated multiple payment providers including:
 
 ---
 
-## 🤖 AI Applications
+## AI Applications
 
 Built AI-powered products including
 
@@ -282,7 +282,7 @@ Built AI-powered products including
 
 ---
 
-## 🏢 Enterprise Applications
+## Enterprise Applications
 
 Developed enterprise systems including
 
@@ -295,7 +295,7 @@ Developed enterprise systems including
 
 ---
 
-# 📦 Open Source
+# Open Source
 
 ### Published Python Packages
 
@@ -306,7 +306,7 @@ More packages coming soon...
 
 ---
 
-# 📝 Technical Writing
+# Technical Writing
 
 I regularly write about
 
@@ -318,25 +318,25 @@ I regularly write about
 - Artificial Intelligence
 - Software Architecture
 
-📚 Techshoor
+Techshoor
 
 https://techshoor.com
 
-📖 Medium
+Medium
 
 https://medium.com/@muhammadsameercss
 
 ---
 
-# 🌍 Portfolio
+# Portfolio
 
-### 🌐 Personal Website
+### Personal Website
 
 https://muhammadsameerdev.netlify.app
 
 ---
 
-# 🤝 Connect With Me
+# Connect With Me
 
 <p align="left">
 
@@ -360,7 +360,7 @@ https://muhammadsameerdev.netlify.app
 
 ---
 
-# 💡 Engineering Philosophy
+# Engineering Philosophy
 
 > *"Great software isn't just about writing code—it's about solving real problems, building scalable systems, automating everything possible, and empowering people through technology."*
 
@@ -368,6 +368,6 @@ https://muhammadsameerdev.netlify.app
 
 <p align="center">
 
-⭐ If you like my work, consider following me and exploring my repositories.
+If you like my work, consider following me and exploring my repositories.
 
 </p>
