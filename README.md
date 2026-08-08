@@ -9,16 +9,23 @@ Building scalable cloud infrastructure, AI-powered platforms, enterprise applica
 </p>
 
 <p align="center">
+
+<a href="https://muhammadsameerdev.netlify.app/">
+<img src="https://img.shields.io/badge/muhammadsameer-mu?style=flat-square&logo=google-chrome&logoColor=white" style="max-width: 100%;">
+</a>
+
+
+
 <a href="https://komarev.com/ghpvc/?username=SameerShiekh77">
-<img src="https://komarev.com/ghpvc/?username=SameerShiekh77&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=SameerShiekh77&label=Profile%20Views&color=0e75b6"/>
 </a>
 
 <a href="https://github.com/SameerShiekh77?tab=followers">
-<img src="https://img.shields.io/github/followers/SameerShiekh77?label=Followers&style=for-the-badge"/>
+<img src="https://img.shields.io/github/followers/SameerShiekh77?label=Followers"/>
 </a>
 
 <a href="https://github.com/SameerShiekh77">
-<img src="https://img.shields.io/github/stars/SameerShiekh77?affiliations=OWNER&style=for-the-badge"/>
+<img src="https://img.shields.io/github/stars/SameerShiekh77?affiliations=OWNER"/>
 </a>
 </p>
 
@@ -118,17 +125,6 @@ I enjoy solving complex engineering challenges, designing scalable architectures
 
 <p align="center">
 
-
-<img
-src="https://github-readme-stats-sigma-five.vercel.app/api?username=SameerShiekh77&show_icons=true&theme=github_dark&hide_border=true"/>
-
-
-</p>
-
----
-
-<p align="center">
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=SameerShiekh77&theme=github-dark-blue&hide_border=true"/>
 
 </p>
@@ -144,195 +140,6 @@ src="https://github-readme-stats-sigma-five.vercel.app/api?username=SameerShiekh
 
 </p>
 
----
-
-
-# Professional Experience
-
-## Engineering Manager – Core Applications
-### Al Nafi | Aug 2022 – Present
-
-Leading engineering teams to build scalable enterprise applications, cloud infrastructure, AI-powered products, and DevOps automation.
-
-**Key Contributions**
-
-- Leading Backend, DevOps & Platform Engineering teams
-- Designing scalable software architecture
-- AWS infrastructure management
-- CI/CD automation
-- Docker & Kubernetes deployments
-- Payment gateway integrations
-- AI-powered products & automation
-- Performance optimization & production monitoring
-
----
-
-## Full Stack Developer
-### Nexia Tech | Oct 2023 – Present
-
-Building enterprise software solutions for clients.
-
-**Projects**
-
-- Custom HRM
-- Custom CRM
-- REST APIs
-- Backend Architecture
-- Database Design
-- Cloud Deployment
-
----
-
-## Full Stack Developer
-### Ranked Designs | Oct 2023 – Present
-
-Developing scalable web applications and backend services while collaborating with cross-functional teams.
-
----
-
-## Full Stack Django Developer
-### Coderz House
-
-- Backend Development
-- Django Applications
-- REST APIs
-- Database Design
-
----
-
-## Junior Faculty
-### Aptech Pakistan
-
-Mentored students in
-
-- Python
-- Django
-- Web Development
-- Programming Fundamentals
-
----
-
-## Software Development
-### ML Sense
-
-Worked on
-
-- Data Analysis
-- Automation
-- Python
-- Reporting
-
-
-
----
-
-# Featured Projects
-
-## Al Nafi Platform
-
-Enterprise Learning Management System serving thousands of students worldwide.
-
-**Tech**
-
-- Python
-- Django
-- Vue
-- PostgreSQL
-- Docker
-- AWS
-
----
-
-## Al Nafi Cloud
-
-Cloud-based virtual lab platform enabling hands-on practical environments.
-
-**Tech**
-
-- Python
-- Docker
-- Kubernetes
-- AWS
-- Redis
-
----
-
-## Payment Gateway
-
-Integrated multiple payment providers including:
-
-- Stripe
-- PayPal
-- dLocal
-- 1Link
-- EasyPaisa
-- JazzCash
-
----
-
-## AI Applications
-
-Built AI-powered products including
-
-- MCQ Generator
-- PDF Summarizer
-- AI Mentor
-- Video Analyzer
-- AI Automation Tools
-
----
-
-## Enterprise Applications
-
-Developed enterprise systems including
-
-- CRM
-- HRM
-- CMS
-- ERP Integrations
-- Affiliate Platform
-- Email Marketing System
-
----
-
-# Open Source
-
-### Published Python Packages
-
-- sameer-simple-calculator
-- currency-converter-rate
-
-More packages coming soon...
-
----
-
-# Technical Writing
-
-I regularly write about
-
-- Python
-- Django
-- DevOps
-- Docker
-- Cloud Computing
-- Artificial Intelligence
-- Software Architecture
-
-Techshoor
-
-https://techshoor.com
-
-Medium
-
-https://medium.com/@muhammadsameercss
-
----
-
-# Portfolio
-
-### Personal Website
-
-https://muhammadsameerdev.netlify.app
 
 ---
 
@@ -353,7 +160,11 @@ https://muhammadsameerdev.netlify.app
 </a>
 
 <a href="https://www.facebook.com/MuhammadSameer47">
-<img src="https://skillicons.dev/icons?i=facebook" />
+  <img src="https://cdn.simpleicons.org/facebook" height="50" width="50" alt="Facebook" />
+</a>
+
+<a href="https://medium.com/@muhammadsameercss">
+  <img src="https://cdn.simpleicons.org/medium" height="40" width="40" alt="Medium" />
 </a>
 
 </p>
