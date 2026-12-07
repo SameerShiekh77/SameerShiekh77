@@ -10,7 +10,7 @@ Building scalable cloud infrastructure, AI-powered platforms, enterprise applica
 
 <p align="center">
 
-<a href="https://muhammadsameerdev.netlify.app/">
+<a href="https://muhammadsameer.tech/">
 <img src="https://img.shields.io/badge/muhammadsameer-mu?style=flat-square&logo=google-chrome&logoColor=white" style="max-width: 100%;">
 </a>
 
